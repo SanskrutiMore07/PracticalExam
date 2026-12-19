@@ -1,0 +1,2 @@
+Q2) Create a simple project and Push on remote server(Like github) using git. and perform some opration. and display a chronological history of Commits
+
